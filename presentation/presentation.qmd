@@ -1,0 +1,64 @@
+---
+pagetitle: "Blend & Smooth – Pitch Deck"
+format:
+  revealjs:
+    theme: white
+    css: custom.css
+    width: 960
+    height: 700
+    margin: 0.04
+    center: true
+    controls: true
+    progress: true
+    slide-number: false
+    hash: true
+    transition: slide
+    embed-resources: true
+---
+
+# Blend & Smooth
+
+Fresh smoothies, made your way
+
+<small>Lucrezia Isabella Mutignani · Web Communication · 2026</small>
+
+## The idea
+
+- Healthy options are rarely quick or personalised, and customers don't always know what's in their drink
+- Blend & Smooth: a smoothie bar brand built around fresh, healthy drinks
+- A website to discover, choose and find us in a few clicks
+- Goal: make the brand easy to find, clear and trustworthy online
+
+## Target audience
+
+- Students and young professionals
+- Fitness and wellness lovers
+
+## The website
+
+- Features: Menu, Locations, Fidelity Points, Contact Us, Location details, Social Media links
+- Visual identity: colours, fonts, imagery
+- Social media: Instagram, Facebook, X, YouTube
+
+## Technology used
+
+- [HTML5]{.accent}: structure of the pages
+- [CSS3]{.accent}: custom style and visual identity
+- [JavaScript]{.accent}: interactive features
+- [Bootstrap 5]{.accent}: responsive grid and buttons
+- [VS Code]{.accent} with Live Server: coding and testing
+- Images and a video for a richer experience
+
+## Lessons learned
+
+- Planning structure and content before coding saves time
+- A responsive layout must be tested on different screen sizes
+- Consistent colours, fonts and images build a professional brand
+- Clear navigation and call-to-action buttons guide the user
+
+## Future improvements
+
+- Smoothie customisation
+- Italian and English versions of the site
+
+## Thank you!

@@ -1,0 +1,8 @@
+:root { --main: #2e9e6b; --accent: #ff7a59; }
+
+.reveal .slides { text-align: center; }
+.reveal h1, .reveal h2 { color: var(--main); text-transform: none; }
+.reveal ul { display: inline-block; text-align: left; }
+.reveal li { margin-bottom: 0.4em; }
+.reveal img { max-height: 400px; border-radius: 12px; }
+.accent { color: var(--accent); }
